@@ -4,6 +4,9 @@
 
 这个仓库从 Treelaw 资源馆的「指引库」单独拆出，目的是让指引数据可以独立检索、引用、复用和提交修订。
 
+- 在线浏览：https://giao-123-sun.github.io/treelaw-guides/
+- 仓库：https://github.com/giao-123-sun/treelaw-guides
+
 在线版使用 Treelaw 资源馆同款版式与品牌，只保留指引库；Skill、模板、书籍等未开源内容不在本仓库。
 
 ## 内容
