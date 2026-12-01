@@ -4,6 +4,8 @@
 
 这个仓库从 Treelaw 资源馆的「指引库」单独拆出，目的是让指引数据可以独立检索、引用、复用和提交修订。
 
+在线版使用 Treelaw 资源馆同款版式与品牌，只保留指引库；Skill、模板、书籍等未开源内容不在本仓库。
+
 ## 内容
 
 | 类型 | 条数 |
@@ -52,7 +54,8 @@
 
 ```
 treelaw-guides/
-├─ index.html                 # 单页检索界面（双击打开）
+├─ index.html                 # 单页检索界面（Treelaw 同款版式）
+├─ assets/                    # Treelaw 样式与 logo（仅品牌展示）
 ├─ data/
 │  ├─ guides.json             # 2,161 条完整元数据
 │  ├─ guides.csv              # 同上的 CSV（UTF-8 BOM）
