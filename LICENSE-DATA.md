@@ -1,10 +1,10 @@
 # 数据许可（LICENSE-DATA）
 
-## 元数据：CC0-1.0
+## 元数据：Apache-2.0
 
-`data/guides.json`、`data/guides.csv`、`data/attachments.json` 中的**元数据**（标题、发布机关、文号、日期、类型、领域、摘要、要点、关键词、来源链接、权利状态等）由 Treelaw 整理，以 **CC0 1.0 Universal** 放弃版权，进入公有领域。
+`data/guides.json`、`data/guides.csv`、`data/attachments.json` 中的**元数据**（标题、发布机关、文号、日期、类型、领域、摘要、要点、关键词、来源链接、权利状态等）由 Treelaw 整理，以 **Apache License 2.0** 授权。
 
-你可以复制、修改、分发、商业使用，无需署名。建议但非强制注明来源：`Treelaw 法律指引库`。
+你可以复制、修改、分发、商业使用，需保留 LICENSE、NOTICE 与归属声明。
 
 ## 官方文件：不受版权保护
 
@@ -16,7 +16,7 @@
 
 ## 摘要
 
-`summaryZh` 和 `points` 是 Treelaw 编辑整理的摘要，不是原文，也不替代原文。摘要随元数据以 CC0 提供。
+`summaryZh` 和 `points` 是 Treelaw 编辑整理的摘要，不是原文，也不替代原文。摘要随元数据以 Apache-2.0 提供。
 
 ## 免责
 

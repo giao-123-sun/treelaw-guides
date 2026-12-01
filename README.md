@@ -48,8 +48,7 @@
 | `association` | 48 | 只索引，不转载 | 律协、行业协会文件；是否可转载未逐件确认，保守处理为只链接。 |
 | `standard` | 1 | 只索引，不转载 | 标准文本，受版权保护。 |
 
-- **元数据**（标题、机关、日期、类型、摘要、关键词、链接）：以 **CC0-1.0** 提供，可自由使用。
-- **代码**（`index.html`、生成脚本）：**MIT**。
+- **元数据与代码**（`index.html`、`data/`、生成脚本）：统一采用 **Apache License 2.0**，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
 - **官方附件**（`files/` 下 108 份 PDF/DOCX/WPS）：属于官方文件，可复制、下载、再分发；请保留原发布机关与来源链接。
 - **非官方正文**：不在本仓库中；请到 `sourcePage` 指向的原发布机构阅读。
 
@@ -64,8 +63,9 @@ treelaw-guides/
 │  ├─ guides.csv              # 同上的 CSV（UTF-8 BOM）
 │  └─ attachments.json        # 108 份附件的清单
 ├─ files/<guide-id>/          # 108 份官方原件
-├─ LICENSE                    # MIT（代码）
-├─ LICENSE-DATA.md            # CC0（元数据）+ 内容例外
+├─ LICENSE                    # Apache License 2.0
+├─ NOTICE                     # 归属声明
+├─ LICENSE-DATA.md            # Apache-2.0（元数据）+ 内容例外
 └─ README.md
 ```
 
@@ -97,6 +97,14 @@ python -m http.server 8000
 ```
 
 筛选：标题/机关/摘要/关键词、类型、机关类型、领域、权利状态、年份、仅有附件。点标题看摘要、要点、原文和附件。
+
+## 维护与开源平台
+
+本仓库按 ZGCA 学院开源要求管理，非涉密技术成果默认采用 **Apache License 2.0**。
+
+- GitHub 组织：https://github.com/bjzgcai
+- Gitee 组织：https://z.gitee.cn/zgca
+- 当前 GitHub 镜像：https://github.com/giao-123-sun/treelaw-guides（待迁移到 `bjzgcai` 组织）
 
 ## 来源与更新
 
